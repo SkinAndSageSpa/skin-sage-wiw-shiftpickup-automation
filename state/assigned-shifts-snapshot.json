@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T05:55:24.058Z",
+  "capturedAt": "2026-11-29T15:12:54.950Z",
   "assigned": {
     "3883301318": {
       "userId": 52119777,
@@ -69,34 +69,6 @@
       "shiftDate": "2026-11-29",
       "startTime": "Sun, 29 Nov 2026 09:15:00 -0800",
       "endTime": "Sun, 29 Nov 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
-    "3883301374": {
-      "userId": 53361040,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
-    "3883301377": {
-      "userId": 52119786,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
-    "3883301392": {
-      "userId": 53361040,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 09:15:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
-    "3883301398": {
-      "userId": 52119786,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 09:15:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 13:00:00 -0800",
       "positionId": 11742908
     },
     "3883301597": {
@@ -609,13 +581,6 @@
       "startTime": "Mon, 30 Nov 2026 16:45:00 -0800",
       "endTime": "Mon, 30 Nov 2026 20:30:00 -0800",
       "positionId": 11742908
-    },
-    "3883302075": {
-      "userId": 53667920,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 09:15:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "positionId": 11742907
     },
     "3883302108": {
       "userId": 53681547,
@@ -2478,13 +2443,6 @@
       "startTime": "Mon, 21 Dec 2026 16:45:00 -0800",
       "endTime": "Mon, 21 Dec 2026 20:30:00 -0800",
       "positionId": 11742908
-    },
-    "3895232568": {
-      "userId": 53801201,
-      "shiftDate": "2026-11-28",
-      "startTime": "Sat, 28 Nov 2026 09:15:00 -0800",
-      "endTime": "Sat, 28 Nov 2026 13:00:00 -0800",
-      "positionId": 0
     }
   }
 }
