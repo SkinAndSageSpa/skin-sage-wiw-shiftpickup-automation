@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-04T22:20:33.535Z",
+  "capturedAt": "2026-12-05T04:05:10.786Z",
   "assigned": {
     "3883301597": {
       "userId": 52950127,
@@ -2561,6 +2561,20 @@
       "shiftDate": "2026-12-28",
       "startTime": "Mon, 28 Dec 2026 16:45:00 -0800",
       "endTime": "Mon, 28 Dec 2026 20:30:00 -0800",
+      "positionId": 11742908
+    },
+    "3899206565": {
+      "userId": 53819455,
+      "shiftDate": "2026-12-04",
+      "startTime": "Fri, 04 Dec 2026 14:00:00 -0800",
+      "endTime": "Fri, 04 Dec 2026 17:00:00 -0800",
+      "positionId": 0
+    },
+    "3899206790": {
+      "userId": 53819455,
+      "shiftDate": "2026-12-05",
+      "startTime": "Sat, 05 Dec 2026 13:00:00 -0800",
+      "endTime": "Sat, 05 Dec 2026 17:00:00 -0800",
       "positionId": 11742908
     }
   }
