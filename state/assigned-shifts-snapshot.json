@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T04:00:03.675Z",
+  "capturedAt": "2026-12-08T15:23:01.958Z",
   "assigned": {
     "3886277163": {
       "userId": 52950127,
@@ -15,13 +15,6 @@
       "endTime": "Wed, 09 Dec 2026 16:45:00 -0800",
       "positionId": 11742907
     },
-    "3886277165": {
-      "userId": 52932012,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
     "3886277166": {
       "userId": 52119777,
       "shiftDate": "2026-12-11",
@@ -34,13 +27,6 @@
       "shiftDate": "2026-12-09",
       "startTime": "Wed, 09 Dec 2026 13:00:00 -0800",
       "endTime": "Wed, 09 Dec 2026 16:45:00 -0800",
-      "positionId": 11742907
-    },
-    "3886277168": {
-      "userId": 52119777,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 16:45:00 -0800",
       "positionId": 11742907
     },
     "3886277169": {
@@ -63,13 +49,6 @@
       "startTime": "Wed, 09 Dec 2026 13:00:00 -0800",
       "endTime": "Wed, 09 Dec 2026 16:45:00 -0800",
       "positionId": 11742908
-    },
-    "3886277172": {
-      "userId": 52950127,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "positionId": 11742907
     },
     "3886277173": {
       "userId": 53109620,
@@ -113,26 +92,12 @@
       "endTime": "Wed, 09 Dec 2026 13:00:00 -0800",
       "positionId": 11742907
     },
-    "3886277183": {
-      "userId": 53689628,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
     "3886277186": {
       "userId": 52950127,
       "shiftDate": "2026-12-11",
       "startTime": "Fri, 11 Dec 2026 09:15:00 -0800",
       "endTime": "Fri, 11 Dec 2026 13:00:00 -0800",
       "positionId": 11742907
-    },
-    "3886277188": {
-      "userId": 52932012,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 09:15:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
     },
     "3886277189": {
       "userId": 52932012,
@@ -146,13 +111,6 @@
       "shiftDate": "2026-12-09",
       "startTime": "Wed, 09 Dec 2026 09:15:00 -0800",
       "endTime": "Wed, 09 Dec 2026 13:00:00 -0800",
-      "positionId": 11742907
-    },
-    "3886277192": {
-      "userId": 52119777,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 09:15:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 13:00:00 -0800",
       "positionId": 11742907
     },
     "3886277194": {
@@ -169,13 +127,6 @@
       "endTime": "Wed, 09 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
-    "3886277196": {
-      "userId": 53109620,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 09:15:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "positionId": 11742907
-    },
     "3886277199": {
       "userId": 52932012,
       "shiftDate": "2026-12-09",
@@ -188,13 +139,6 @@
       "shiftDate": "2026-12-11",
       "startTime": "Fri, 11 Dec 2026 09:15:00 -0800",
       "endTime": "Fri, 11 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
-    "3886277204": {
-      "userId": 52576877,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 09:15:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
     "3886277205": {
@@ -456,13 +400,6 @@
       "endTime": "Wed, 09 Dec 2026 20:30:00 -0800",
       "positionId": 11742907
     },
-    "3886277267": {
-      "userId": 52950127,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 20:30:00 -0800",
-      "positionId": 11742907
-    },
     "3886277268": {
       "userId": 52268300,
       "shiftDate": "2026-12-11",
@@ -489,13 +426,6 @@
       "shiftDate": "2026-12-09",
       "startTime": "Wed, 09 Dec 2026 13:00:00 -0800",
       "endTime": "Wed, 09 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
-    "3886277274": {
-      "userId": 53689628,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 20:30:00 -0800",
       "positionId": 11742908
     },
     "3886278141": {
@@ -525,13 +455,6 @@
       "startTime": "Fri, 11 Dec 2026 16:45:00 -0800",
       "endTime": "Fri, 11 Dec 2026 20:30:00 -0800",
       "positionId": 11742907
-    },
-    "3886278149": {
-      "userId": 53681547,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 13:00:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
     },
     "3886278152": {
       "userId": 53801201,
@@ -615,13 +538,6 @@
       "shiftDate": "2026-12-13",
       "startTime": "Sun, 13 Dec 2026 13:00:00 -0800",
       "endTime": "Sun, 13 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
-    "3886278182": {
-      "userId": 53681547,
-      "shiftDate": "2026-12-07",
-      "startTime": "Mon, 07 Dec 2026 16:45:00 -0800",
-      "endTime": "Mon, 07 Dec 2026 20:30:00 -0800",
       "positionId": 11742908
     },
     "3886278187": {
