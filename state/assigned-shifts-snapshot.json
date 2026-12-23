@@ -1,18 +1,11 @@
 {
-  "capturedAt": "2026-12-23T04:58:44.062Z",
+  "capturedAt": "2026-12-23T12:07:47.699Z",
   "assigned": {
     "3893930308": {
       "userId": 52576868,
       "shiftDate": "2026-12-24",
       "startTime": "Thu, 24 Dec 2026 09:15:00 -0800",
       "endTime": "Thu, 24 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
-    "3893930309": {
-      "userId": 52576877,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 09:15:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
     "3893930310": {
@@ -22,26 +15,12 @@
       "endTime": "Sat, 26 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
-    "3893930312": {
-      "userId": 53109620,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 09:15:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "positionId": 11742907
-    },
     "3893930314": {
       "userId": 52119786,
       "shiftDate": "2026-12-24",
       "startTime": "Thu, 24 Dec 2026 09:15:00 -0800",
       "endTime": "Thu, 24 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
-    },
-    "3893930315": {
-      "userId": 52119777,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 09:15:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "positionId": 11742907
     },
     "3893930317": {
       "userId": 52119777,
@@ -50,26 +29,12 @@
       "endTime": "Thu, 24 Dec 2026 13:00:00 -0800",
       "positionId": 11742907
     },
-    "3893930318": {
-      "userId": 52932012,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 09:15:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
     "3893930320": {
       "userId": 53109620,
       "shiftDate": "2026-12-23",
       "startTime": "Wed, 23 Dec 2026 16:45:00 -0800",
       "endTime": "Wed, 23 Dec 2026 20:30:00 -0800",
       "positionId": 11742907
-    },
-    "3893930325": {
-      "userId": 52119785,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 09:15:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
     },
     "3893930327": {
       "userId": 52268300,
@@ -197,13 +162,6 @@
       "endTime": "Sun, 27 Dec 2026 13:00:00 -0800",
       "positionId": 11742907
     },
-    "3893930381": {
-      "userId": 52119786,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 20:30:00 -0800",
-      "positionId": 11742908
-    },
     "3893930383": {
       "userId": 52119777,
       "shiftDate": "2026-12-27",
@@ -218,32 +176,11 @@
       "endTime": "Sun, 27 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
-    "3893930389": {
-      "userId": 53801201,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 20:30:00 -0800",
-      "positionId": 11742908
-    },
-    "3893930395": {
-      "userId": 52268300,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 20:30:00 -0800",
-      "positionId": 11742907
-    },
     "3893930399": {
       "userId": 52119786,
       "shiftDate": "2026-12-26",
       "startTime": "Sat, 26 Dec 2026 13:00:00 -0800",
       "endTime": "Sat, 26 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
-    "3893930401": {
-      "userId": 52119785,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
       "positionId": 11742908
     },
     "3893930402": {
@@ -253,26 +190,12 @@
       "endTime": "Sat, 26 Dec 2026 16:45:00 -0800",
       "positionId": 11742908
     },
-    "3893930404": {
-      "userId": 53689628,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "positionId": 11742908
-    },
     "3893930406": {
       "userId": 52119789,
       "shiftDate": "2026-12-24",
       "startTime": "Thu, 24 Dec 2026 13:00:00 -0800",
       "endTime": "Thu, 24 Dec 2026 16:45:00 -0800",
       "positionId": 11742908
-    },
-    "3893930407": {
-      "userId": 52119777,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "positionId": 11742907
     },
     "3893930409": {
       "userId": 52119777,
@@ -288,25 +211,11 @@
       "endTime": "Thu, 24 Dec 2026 16:45:00 -0800",
       "positionId": 11742907
     },
-    "3893930413": {
-      "userId": 52268300,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "positionId": 11742907
-    },
     "3893930414": {
       "userId": 52119786,
       "shiftDate": "2026-12-26",
       "startTime": "Sat, 26 Dec 2026 09:15:00 -0800",
       "endTime": "Sat, 26 Dec 2026 13:00:00 -0800",
-      "positionId": 11742908
-    },
-    "3893930416": {
-      "userId": 52932012,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
       "positionId": 11742908
     },
     "3893930687": {
@@ -358,25 +267,11 @@
       "endTime": "Wed, 23 Dec 2026 13:00:00 -0800",
       "positionId": 11742908
     },
-    "3893930710": {
-      "userId": 53667920,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 16:45:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 20:30:00 -0800",
-      "positionId": 11742907
-    },
     "3893930712": {
       "userId": 53667920,
       "shiftDate": "2026-12-26",
       "startTime": "Sat, 26 Dec 2026 09:15:00 -0800",
       "endTime": "Sat, 26 Dec 2026 13:00:00 -0800",
-      "positionId": 11742907
-    },
-    "3893930715": {
-      "userId": 53667920,
-      "shiftDate": "2026-12-22",
-      "startTime": "Tue, 22 Dec 2026 13:00:00 -0800",
-      "endTime": "Tue, 22 Dec 2026 16:45:00 -0800",
       "positionId": 11742907
     },
     "3897380182": {
